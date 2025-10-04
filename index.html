@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body {
+            background-image: url(landscapebg7.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey</title>
+</head>
+<body>
+    <h1><em><center>MLBB Update</center></em></h1>
+    <p><em><center>Let us know your experience about the latest update!</center></em></p>
+    <div>
+    <form action="feedback.html" method="get">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your Name" required>
+    </div>
+    <br>
+    <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your Email" required>
+    </div>
+    <br>
+    <div>
+        <label for="IGN">IGN:</label>
+        <input type="text" id="IGN" placeholder="Enter your IGN" required>    
+    </div>
+    <br>
+    <div>
+        <label for="ID Number">ID Number:</label>
+        <input type="text" id="ID Number" placeholder="Enter your ID Number" required>
+    </div>
+    <br>
+    <div>
+        <label for="Role">Role:</label>
+        <select id="Role" required>
+         <option>Position1 (Carry)</option>
+         <option>Position2 (GoldLaner or Mid)</option>
+         <option>Position3 (EXP laner)</option>
+         <option>Position4 (Roamer or Support)</option>
+         <option>Position5 (Tank or Roamer)</option>
+        </select>
+    </div>
+    <br>
+    <div>
+        <label for="map">What map do you like in the current update?</label>
+        <select id="map" required>
+            <option>Dangerous Grass</option>
+            <option>Broken Walls</option>
+            <option>Flying Clouds</option>
+            <option>Expanding Rivers</option>
+        </select>
+    </div>
+    <br>
+    <div>
+        <label for="suggestions">Suggestions:</label>
+        <input type="text" placeholder="Enter your Suggestions" required>
+    </div>
+    <br>
+    <div class="star-rating">
+        <label>Ratings:</label><br>
+        <input type="radio" id="rate5" name="star-rating" value="1">
+        <label for="rate5" title="5 stars">⭐⭐⭐⭐⭐</label><br>
+        <input type="radio" id="rate2" name="star-rating" value="2">
+        <label for="rate4" title="4 stars">⭐⭐⭐⭐</label><br>
+        <input type="radio" id="rate4" name="star-rating" value="3">
+        <label for="rate3" title="3 stars">⭐⭐⭐</label><br>
+        <input type="radio" id="rate4" name="star-rating" value="4">
+        <label for="rate2" title="2 stars">⭐⭐</label><br>
+        <input type="radio" id="rate5" name="star-rating" value="5">
+        <label for="rate1" title="1 star">⭐</label>
+    </div>
+    <br>
+    <div>
+        <input type="Submit">
+    </div>
+</body>
+</html>
